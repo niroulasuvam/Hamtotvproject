@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "550974144768",
+    "firebase_url": "https://hamrotv-5bedf-default-rtdb.firebaseio.com",
+    "project_id": "hamrotv-5bedf",
+    "storage_bucket": "hamrotv-5bedf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550974144768:android:8e9f89f2e45ec2073b33e5",
+        "android_client_info": {
+          "package_name": "com.example.HamroTV"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwwBNcJO6taGL1lD8pyoFNrCD9aUk5_q8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550974144768:android:0846b837f7555e3b3b33e5",
+        "android_client_info": {
+          "package_name": "com.example.hamrotv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwwBNcJO6taGL1lD8pyoFNrCD9aUk5_q8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
